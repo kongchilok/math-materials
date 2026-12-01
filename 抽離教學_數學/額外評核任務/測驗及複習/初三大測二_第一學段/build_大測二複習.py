@@ -532,14 +532,13 @@ def student():
                ('③ 三角形內角和是 {180°}', '{∠B=}(180°－＿＿＿＿)÷2＝＿＿＿＿')])]))
     P.append(pbox([cut_tail(aside_layout(
         [P_('26．如圖，AB 是 {⊙O} 的直徑，弦 {CD⊥AB} 於點 E。若 {AE=2}，{CD=12}，求 {⊙O} 的半徑。（11 分）')],
-        [F(M, 'q26', 3.0)], main_pct=0.68, media=M)),
+        [F(M, 'q26', 2.6)], main_pct=0.68, media=M)),
         frame([('① 垂徑定理：CD 被平分', '{CE=}＿＿＿＿÷2＝＿＿＿＿'),
                ('② 設半徑為 r，連接 OC', '{OC=r}，{OE=r-}＿＿＿＿'),
                ('③ 在直角 △OCE 中用勾股定理', '{r^2}＝（{r}－＿＿）²＋＿＿²'),
-               ('④ 展開、解方程', '')]),
-        P_('')] + write_lines(2)))
+               ('④ 展開、解方程', '')])] + write_lines(2)))
 
-    P.append(heading('B 部（共 18 分）', page_break_before=False))
+    P.append(heading('B 部（共 18 分）', page_break_before=True))
     P.append(pbox([cut_tail(aside_layout(
         [P_('27．如圖，{⊙O} 的直徑 AB 與弦 CD 相交於點 E。若 {BE=2}，{AE=6}，{∠AED=45°}，求 CD 的長。（8 分）')],
         [F(M, 'q27', 3.2)], main_pct=0.68, media=M)),
